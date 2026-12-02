@@ -31,7 +31,12 @@ de aplicativos Android utilizando Kotlin e Android Studio.
 
 ## Demonstração
 
-![Tela1](imagens/telaInicial.jpeg)
-![Tela2](imagens/tela2.jpeg)
-![Tela3](imagens/tela3.jpeg)
-![Tela4](imagens/tela4.jpeg)
+## Demonstração do aplicativo
+
+<img src="imagens/telaInicial.jpeg" width="250" alt="Tela inicial">
+
+<img src="imagens/tela2.jpeg" width="250" alt="Tela 2">
+
+<img src="imagens/tela3.jpeg" width="250" alt="Tela 3">
+
+<img src="imagens/tela4.jpeg" width="250" alt="Tela 4">
